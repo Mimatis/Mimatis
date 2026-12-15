@@ -18,7 +18,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://www.mimatis.org/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Cormorant:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@500;600;700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Cormorant:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -1729,6 +1729,52 @@ a.jn-more{text-decoration:none}
 @media(max-width:760px){.nb-in{grid-template-columns:1fr;padding:0 16px}.nb-cover{max-width:200px;margin:0 auto}.nb-btn{display:block;text-align:center}}
 @media(prefers-reduced-motion:reduce){.nb-cover,.nb-cover:hover,.nb-btn:hover{transform:none}}
 /* /nb-band */
+/* design-refresh (Dec 2026): softer, warmer look — serif headings, rounded buttons, sentence-case labels */
+:root{--serif:'Lora',Georgia,serif;--sans:'Manrope','Montserrat',sans-serif;--deep:#0B4A5A}
+body{font-family:var(--sans);font-weight:500;line-height:1.75;font-size:17px}
+.hero-title,.sec-title,.cr-title,.lt-h,.lt-table-title,.gtitle,.artist-title,.res-title,.rname,.stitle,.acc-name,.nova-card-title,.info-strip h3,#pg-home .hm-h2,#pg-home .hm-path h3,.jn-share h2,.hm-card h3,.why-h,.hfh-h{font-family:var(--serif);color:var(--deep);letter-spacing:-.01em}
+#pg-home .hero-title{font-weight:700;letter-spacing:-.015em;line-height:1.1;font-size:clamp(2.5rem,5.2vw,4.4rem)}
+.hero-title em,#pg-home .hm-h2 em{color:var(--green);font-style:italic}
+.sec-title,#pg-home .hm-h2{font-weight:600}
+.logo,.foot-logo{font-family:var(--serif);font-weight:600;letter-spacing:.14em}
+.nav-links button{font-family:var(--sans);font-size:.92rem;font-weight:600;letter-spacing:0;text-transform:none;color:var(--deep)}
+.nav-links button:hover{color:var(--green)}
+.foot-link{font-size:.9rem;letter-spacing:0;text-transform:none}
+/* labels: no more tiny spaced capitals */
+.hero-eyebrow{display:none!important}
+.hm-eye,.hm-path-for,.hm-partners-lbl,.hmg-tag,.hm-tile-k,.hm-card-k,.hm-jr-k,.why-eye,.hfh-eye{font-family:var(--sans);font-size:.92rem!important;font-weight:700;letter-spacing:0!important;text-transform:none!important;color:var(--green-dark)}
+/* buttons: round pills, bold, sentence case */
+.btn-ink,.btn-bdr,.btn-rose,.btn-red,.btn-rose-outline,.hmg-btn,.why-cta,.hfh-btn,.pf-btn,.bsm,.hm-go{font-family:var(--sans)!important;font-size:.95rem!important;font-weight:700!important;letter-spacing:0!important;text-transform:none!important;border-radius:999px!important;padding:.85rem 1.9rem!important;transition:background .2s,color .2s,border-color .2s}
+.btn-bdr,.hmg-btn-o,.btn-rose-outline{border-width:1.5px}
+.fbtn,.tbtn{font-family:var(--sans);font-size:.9rem;letter-spacing:0;text-transform:none;border-radius:999px}
+/* cards, inputs, boxes: generous soft corners */
+#pg-home .hm-find{border-radius:24px;box-shadow:none;border:0;background:rgba(255,255,255,.94)}
+.hm-select,.pf input,.pf select,.lf select,.lf input{border-radius:14px}
+#pg-home .hm-path,#pg-home .hm-tile,.hm-jr-card img,.hm-card,.gs-card,.res-card,.rcard,.jn-card{border-radius:20px;overflow:hidden}
+#pg-home .hm-path:hover{box-shadow:none}
+.hm-chips a,.hm-live,.hm-ig{border-radius:999px}
+.hm-chips a{font-weight:600}
+.jn-share{border-left:0;border-radius:20px}
+@media(max-width:760px){body{font-size:16px}.btn-ink,.btn-bdr,.btn-rose,.btn-red{padding:.8rem 1.5rem!important}}
+/* extra refresh rules */
+.pg h1,.pg h2,.pg h3,.nb-h,.hm-card h3,.hm-pad h3{font-family:var(--serif);color:var(--deep);letter-spacing:-.01em}
+.nb-h{font-weight:700}
+.nb-btn{font-family:var(--sans)!important;font-size:.95rem!important;font-weight:700!important;letter-spacing:0!important;border-radius:999px!important;padding:.9rem 2rem!important}
+.nb-new,.impact-l{font-family:var(--sans);font-size:.9rem;letter-spacing:0;text-transform:none;font-weight:600}
+.impact-n{font-family:var(--serif);font-weight:700}
+.nb-cover{border-radius:18px;overflow:hidden}
+.hm-w,.hm-comp>*>h2,.hm-comp-lead{color:#fff!important}
+.hm-eye-w{color:#fff!important}
+.hm-comp-card h3,.hm-comp-card h4{color:var(--deep)}
+.gd-hero-in h1,.gd-hero-in h2,.gd-h1,.gd-h1 em{color:#fff!important}
+.gd-eye,.sec-eye,.pa-eye,.ws-eye,.ws-k,.gs-card-eye,.gs-nova-eye,.gs-eye,.partners-eye,.newsletter-eye,.jn-eye,.gs-pres-lbl,.gs-say-lbl,.hm-mail-lbl,.gd-mail-lbl,.fr-lbl,.gs-acc-note-lbl{font-family:var(--sans)!important;font-size:.92rem!important;font-weight:700!important;letter-spacing:0!important;text-transform:none!important}
+.ws-k,.ws-h1,.jn-h1,.gd-h1,.article-title,.pa-h1,.pg [class*="-h1"]{font-family:var(--serif)}
+.ws-k{color:var(--deep)}
+.ws-h1,.jn-h1,.article-title{color:var(--deep)}
+.cg{border:0;gap:.6rem;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.cb{font-family:var(--sans);font-size:.92rem;font-weight:600;color:var(--deep);border:1.5px solid var(--bdr);border-radius:999px;padding:.7rem 1.1rem;text-align:center}
+.cb:hover{border-color:var(--green)}
+/* /design-refresh */
 </style>
 <script type="application/ld+json">
 {
@@ -1974,7 +2020,6 @@ a.jn-more{text-decoration:none}
   <!-- HERO -->
   <div class="hero-section">
     <div class="hero-inner">
-      <span class="hero-eyebrow">Pregnancy and baby loss &middot; Support around the world</span>
       <h1 class="hero-title">For every parent<br>who has <em>lost a baby.</em></h1>
       <p class="hero-sub">Verified support, practical guidance and a place to remember, for parents after miscarriage, stillbirth or the death of a baby, wherever they live.</p>
       <div class="hm-find">
